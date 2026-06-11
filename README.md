@@ -63,8 +63,3 @@ To execute the table-driven tests for the dynamic age calculation logic (require
 Bash
 go test ./internal/service -v
 
-Run these three commands in your terminal to sync it:
-```bash
-git add README.md
-git commit -m "docs: finalize complete README instructions"
-git push origin main
